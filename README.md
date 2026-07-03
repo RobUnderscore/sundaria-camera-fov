@@ -9,6 +9,11 @@ built against a [Dumper-7](https://github.com/Encryqed/Dumper-7)-generated SDK a
 > zoom distance, collision) — no gameplay/stat changes, nothing that affects other
 > players in co-op. There is no anti-cheat in the game.
 
+<img width="2080" height="1050" alt="image" src="https://github.com/user-attachments/assets/8bbf8a04-0951-4d19-a675-a4806e0fdf3a" />
+
+<img width="2114" height="1027" alt="image" src="https://github.com/user-attachments/assets/9166e688-07c9-4ebb-b1ad-b8e06f669751" />
+
+
 ## Features
 - **FOV override** — set the field of view (40–130).
 - **Camera distance override** — pull the camera further out / in than the game allows.
