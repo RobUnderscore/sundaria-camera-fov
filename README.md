@@ -25,6 +25,17 @@ built against a [Dumper-7](https://github.com/Encryqed/Dumper-7)-generated SDK a
 ## Controls
 - **`INSERT`** — toggle the menu.
 
+## Compatibility
+Built and tested against **Dungeons of Sundaria** — Steam **build `15427624`**
+(≈ 2026-06-30 update), Unreal Engine **4.27.2** (CL 49798, `Archon`).
+
+The tool reads the game's memory at **fixed offsets baked in at build time**, so a
+game patch that shifts those class layouts can stop it working (usually a hang or the
+menu not appearing). If a future update breaks it, it needs a fresh Dumper-7 dump +
+rebuild (see *Build from source*) and a new release — end users just grab the updated
+build. You can check your installed build id under *Steam → right-click Dungeons of
+Sundaria → Properties → Updates*, or in `steamapps/appmanifest_587520.acf`.
+
 ---
 
 ## Install (release build)
